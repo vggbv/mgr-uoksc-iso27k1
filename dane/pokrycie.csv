@@ -1,0 +1,151 @@
+req_id,wersja,pokrycie,uzasadnienie_pokrycia
+UKSC.8.1.1.a1,v1.0,pelne,Suma KL.6.1.2 (proces szacowania) i KL.8.2 (wykonywanie w zaplanowanych odstępach) obejmuje wszystkie elementy wymogu.
+UKSC.8.1.1.a2,v1.0,pelne,subset_of z KL.6.1.3 (R5b) i KL.8.3.
+UKSC.8.1.2.g,v1.0,czesciowe,Tryb ciągły poza A.8.16.
+UKSC.8.1.2.k,v1.0,pelne,subset_of z A.8.24.
+UKSC.8.1.3,v1.0,pelne,Suma A.5.7 (zagrożenia) i A.8.8 (podatności) obejmuje oba przedmioty zbierania informacji - P1: suma relacji intersects i superset_of.
+UKSC.8.1.5.b,v1.0,czesciowe,Regularność i zalecenia producenta poza celami.
+UKSC.8c.1,v1.0,czesciowe,Odpowiedzialność prawna kierownika poza normą.
+UKSC.8e.1,v1.0,czesciowe,Coroczne szkolenie kierownika poza normą.
+UKSC.8e.3,v1.0,czesciowe,Przedmiot dokumentu wynika z ustawy.
+UKSC.8f.1.a1,v1.0,czesciowe,Informacja z KRK poza normą.
+UKSC.8f.1.a2,v1.0,czesciowe,Warunek dopuszczenia poza normą.
+UKSC.9.1.1,v1.0,czesciowe,Liczba osób i adresat poza normą.
+UKSC.10.7,v1.0,czesciowe,Okres 2 lat poza normą.
+UKSC.11.1.4,v1.0,czesciowe,Termin 24 h i adresat poza normą.
+UKSC.12b.1,v1.0,czesciowe,Sprawozdanie dla CSIRT poza normą.
+UKSC.14,v1.0,czesciowe,Forma organizacyjna ustawowa poza normą.
+UKSC.15.1,v1.0,czesciowe,Cykl i przedmiot audytu poza normą.
+UKSC.15.1a,v1.0,brak,Brak celu merytorycznego.
+UKSC.46.7,v1.0,brak,Tylko cel pomocniczy A.5.31.
+UKSC.53c.1,v1.0,brak,Brak celu merytorycznego.
+UKSC.7c.1,v1.0,brak,Brak celu merytorycznego.
+UKSC.8g,v1.0,brak,Brak celu merytorycznego.
+UKSC.Z4.I.5,v1.0,czesciowe,Zasada minimalnych uprawnień poza treścią A.5.15 i A.5.18 (R3).
+UKSC.Z4.II.6.a1,v1.0,czesciowe,Suma intersects A.8.8 i KL.9.1 nie obejmuje testowania poziomu bezpieczeństwa.
+UKSC.Z4.II.6.a2,v1.0,czesciowe,Tylko intersects z A.5.36; testowanie stosowania zasad cyberhigieny jako metoda poza zabezpieczeniem.
+UKSC.Z4.III.1,v1.0,czesciowe,Częstotliwość roczna poza normą.
+UKSC.8.1,v1.0,czesciowe,Zakres ustawowy SZBI poza klauzulami.
+UKSC.8.1.2.a1,v1.0,pelne,subset_of z KL.6.1.2.
+UKSC.8.1.2.a2,v1.0,pelne,subset_of z A.5.1.
+UKSC.8.1.2.b,v1.0,pelne,"P6: suma A.8.26 (nabywanie i rozwój), A.8.9 (eksploatacja), A.8.29 (testowanie), A.8.32 (utrzymanie) obejmuje wszystkie fazy wymienione w przepisie."
+UKSC.8.1.2.c,v1.0,pelne,"P6: suma A.7.2, A.7.4, A.7.5, A.7.11 obejmuje bezpieczeństwo fizyczne, środowiskowe i kontrolę dostępu."
+UKSC.8.1.2.d,v1.0,pelne,"P6; elementy wg druku nr 1955, przypis 28 (weryfikacja kandydatów, warunki zatrudnienia, postępowanie dyscyplinarne, zakończenie zatrudnienia) - każdy ma cel (A.6.1, A.6.2, A.6.4, A.6.5)."
+UKSC.8.1.2.e,v1.0,czesciowe,Ciągłość łańcucha dostaw poza celami.
+UKSC.8.1.2.f,v1.0,czesciowe,Rodzaje planów i cele ustawowe poza celami.
+UKSC.8.1.2.h,v1.0,pelne,subset_of z KL.9.1.
+UKSC.8.1.2.i,v1.0,pelne,subset_of z A.6.3.
+UKSC.8.1.2.j,v1.0,czesciowe,Tylko intersects; treść cyberhigieny nieokreślona.
+UKSC.8.1.2.l,v1.1,czesciowe,A.5.14 i A.8.5 obejmują bezpieczną komunikację i uwierzytelnianie; uwierzytelnianie wieloskładnikowe dopiero w wytycznych 27002 (R3).
+UKSC.8.1.2.m,v1.0,pelne,"P6; elementy wg druku nr 1955, przypis 33 - każdy ma cel (A.5.9-A.5.12)."
+UKSC.8.1.2.n,v1.0,pelne,subset_of z A.5.15.
+UKSC.8.1.4,v1.0,czesciowe,"P6: wyszukiwanie powiązań między incydentami bez celu; wnioski (A.5.27), usuwanie przyczyn (KL.10.2), ramy procesu (A.5.24); obsługa incydentu - osobny wymóg UKSC.11.1.1 (R2)."
+UKSC.8.1.5.a,v1.0,pelne,"Suma A.8.24, A.8.13, A.8.14 obejmuje poufność, integralność, dostępność i autentyczność (P6)."
+UKSC.8.1.5.c,v1.0,czesciowe,P6: elementy obszaru nieustalone w przepisie ani uzasadnieniu - pełność niewykazana.
+UKSC.8.1.5.d,v1.0,czesciowe,Niezwłoczność działania poza normą.
+UKSC.8.2.1,v1.0,pelne,subset_of z A.5.19.
+UKSC.8.2.2,v1.0,czesciowe,Tylko superset_of z A.5.21.
+UKSC.8.2.3,v1.0,czesciowe,Konkretne źródło informacji poza A.5.21.
+UKSC.8.2.4,v1.0,czesciowe,Konkretne źródło informacji poza A.5.21.
+UKSC.8.3,v1.0,czesciowe,Zakres SZBI wyznaczony w ustawie poza normą.
+UKSC.8.4,v1.0,czesciowe,Obowiązek objęcia systemu innego podmiotu publicznego poza KL.4.3.
+UKSC.7b.4,v1.0,brak,Brak celu merytorycznego.
+UKSC.7c.2,v1.0,brak,Brak celu merytorycznego.
+UKSC.7c.3,v1.0,brak,Brak celu merytorycznego.
+UKSC.7c.4,v1.0,brak,Brak celu merytorycznego.
+UKSC.7c.5,v1.0,brak,Brak celu merytorycznego.
+UKSC.7c.6,v1.0,brak,Brak celu merytorycznego.
+UKSC.7f.3,v1.0,brak,Brak celu merytorycznego.
+UKSC.8d.1,v1.0,pelne,"Suma KL.5.1 (przygotowanie, wdrażanie, stosowanie, kierowanie) i KL.9.3 (przegląd z decyzjami) obejmuje wszystkie elementy wymogu (P1)."
+UKSC.8d.2,v1.0,pelne,subset_of z KL.7.1 i KL.5.1.
+UKSC.8d.3,v1.0,czesciowe,Nadzór kierownika nad wykonaniem zadań poza celami.
+UKSC.8d.4,v1.1,pelne,subset_of z A.6.3.
+UKSC.8d.5,v1.0,czesciowe,Suma A.5.31 (wymagania prawne istotne dla bezpieczeństwa informacji) i A.5.36 (zgodność z politykami bezpieczeństwa) nie obejmuje zgodności całej działalności z prawem i regulacjami wewnętrznymi.
+UKSC.8e.2,v1.0,czesciowe,Zakres szkolenia wyznaczony ustawą poza normą.
+UKSC.8f.2,v1.0,czesciowe,Tylko superset_of z A.6.1.
+UKSC.8f.4,v1.0,czesciowe,Ustawowy zakaz realizacji zadań poza normą.
+UKSC.8h.1,v1.0,czesciowe,Wymiana z CSIRT i podmiotami KSC poza celami.
+UKSC.8h.4.a1,v1.0,czesciowe,Oznaczenie zakresu odbiorców poza celami.
+UKSC.8h.4.a2,v1.0,czesciowe,Związanie zakresem wytwórcy poza celami.
+UKSC.8h.5,v1.0,czesciowe,Zakaz dotyczący systemu KSC poza normą.
+UKSC.8b.1,v1.0,brak,"D3a: wyłączony z metryk mapowania bezpośredniego; pokrycie środków rozp. 2024/2690 - ścieżka pośrednia (tabela ENISA, D3)."
+UKSC.9.1.2,v1.0,czesciowe,Tylko superset_of z KL.7.4 (siła 1); obowiązek informacyjny wobec użytkowników usługi poza normą.
+UKSC.9.1.3,v1.0,czesciowe,Kanał zgłoszeń dla użytkowników usługi poza normą.
+UKSC.9.1.4,v1.0,brak,Brak celu merytorycznego.
+UKSC.10.1,v1.0,pelne,Suma KL.7.5.2 (opracowanie i aktualizacja) i KL.8.1 (stosowanie w procesach) obejmuje wszystkie czynności wymogu; zakres dokumentacji - osobne wymogi (R2).
+UKSC.10.3.1,v1.0,pelne,subset_of z KL.7.5.1.
+UKSC.10.3.3,v1.0,czesciowe,System zarządzania ciągłością działania poza zakresem normy.
+UKSC.10.3.4,v1.0,czesciowe,Pełna dokumentacja techniczna poza normą.
+UKSC.10.3.5,v1.0,czesciowe,Zakres dokumentacji sektorowej nieokreślony.
+UKSC.10.4,v1.0,czesciowe,Zapisy wszystkich czynności dokumentacji normatywnej - norma: w zakresie niezbędnym.
+UKSC.10.6.1,v1.0,czesciowe,Zasada dostępu zgodnie z zadaniami nie wynika z treści normy (R3).
+UKSC.10.6.2,v1.0,pelne,subset_of z KL.7.5.3.
+UKSC.10.6.3,v1.0,czesciowe,"Kontrola wersji w normie jako przykład, nie obowiązek."
+UKSC.10.8.a1,v1.0,czesciowe,Protokół brakowania o określonej treści poza normą.
+UKSC.10.8.a2,v1.0,czesciowe,Trwałe przechowywanie protokołów poza normą.
+UKSC.13.1,v1.0,brak,Brak celu merytorycznego; uprawnienie - poza mianownikiem pokrycia (R6a).
+UKSC.13.3,v1.0,czesciowe,Oznaczenie tajemnic przy przekazaniu do CSIRT poza normą.
+UKSC.16.2,v1.0,czesciowe,Termin pierwszego audytu poza normą.
+UKSC.46.6,v1.0,czesciowe,"P6: element „ciągłość działania” bez celu w limicie D5; bezpieczeństwo stanowisk (A.8.1), aktualność zabezpieczeń (A.8.8), rozliczalność (A.8.15), skuteczność zabezpieczeń (KL.9.1) mają cele."
+UKSC.53c.4,v1.0,brak,Brak celu merytorycznego.
+UKSC.11.1.1,v1.0,czesciowe,"P6: R3: rejestrowanie i priorytetyzacja bez celu; wykrywanie (A.8.16), analizowanie i klasyfikowanie (A.5.25), działania naprawcze i ograniczenie skutków (A.5.26), ramy procesu (A.5.24) - elementy z art. 2 pkt 10."
+UKSC.11.1.2,v1.0,brak,Brak celu merytorycznego.
+UKSC.11.1.3,v1.0,czesciowe,Progi ustawowe poza normą.
+UKSC.11.1.4a,v1.0,czesciowe,Termin 72 h i adresat poza normą.
+UKSC.11.1.4b,v1.0,czesciowe,Sprawozdanie dla CSIRT poza normą.
+UKSC.11.1.4c,v1.0,czesciowe,Sprawozdanie dla CSIRT i termin poza normą.
+UKSC.11.1.5,v1.0,czesciowe,Współdziałanie z CSIRT poza normą.
+UKSC.11.1.6.a1,v1.0,czesciowe,Obowiązek usunięcia w terminie wyznaczonym przez organ poza normą.
+UKSC.11.1.6.a2,v1.0,brak,Brak celu merytorycznego.
+UKSC.11.1a,v1.0,czesciowe,Termin 24 h i adresat poza normą.
+UKSC.11.2,v1.0,brak,Brak celu merytorycznego.
+UKSC.11.2a,v1.0,czesciowe,Obowiązek informowania użytkowników poza normą.
+UKSC.11.2b,v1.0,czesciowe,Obowiązek informowania użytkowników poza normą.
+UKSC.12.1,v1.0,czesciowe,Treść wczesnego ostrzeżenia poza normą.
+UKSC.12.2,v1.0,czesciowe,Wniosek do CSIRT poza normą (uprawnienie - poza mianownikiem).
+UKSC.12.3,v1.0,czesciowe,Treść zgłoszenia poza normą.
+UKSC.12.5,v1.0,czesciowe,Uzupełnianie zgłoszenia poza normą.
+UKSC.12.6,v1.0,czesciowe,Ujawnienie informacji chronionych organowi poza normą.
+UKSC.12.8,v1.0,czesciowe,Oznaczanie tajemnic w zgłoszeniu poza normą.
+UKSC.12a,v1.0,czesciowe,Treść sprawozdania końcowego poza normą.
+UKSC.12b.2,v1.0,czesciowe,Sprawozdanie dla CSIRT i termin poza normą.
+UKSC.15.1b,v1.0,czesciowe,Audyt na nakaz organu poza normą.
+UKSC.15.2,v1.0,czesciowe,Kwalifikacje audytorów poza normą.
+UKSC.15.2a,v1.0,czesciowe,Kryterium niezależności i karencja poza normą.
+UKSC.15.7,v1.0,brak,Brak celu merytorycznego.
+UKSC.Z4.I.1,v1.0,czesciowe,Tylko intersects z A.5.9; procesy ICT poza treścią zabezpieczenia.
+UKSC.Z4.I.2.a1,v1.0,pelne,subset_of z A.8.9.
+UKSC.Z4.I.2.a2,v1.0,pelne,subset_of z A.8.19.
+UKSC.Z4.I.3.a,v1.0,pelne,"P6; elementy wg brzmienia (wprowadzenie pkt 3): kradzież i nieuprawniony dostęp (A.7.1, A.7.2), uszkodzenia i zakłócenia (A.7.5, A.7.11) - każdy element ma cel."
+UKSC.Z4.I.3.b,v1.0,czesciowe,P6: elementy obszaru (rodzaje oprogramowania zabezpieczającego i zabezpieczeń sprzętowych) nieustalone w przepisie ani uzasadnieniu - pełność niewykazana.
+UKSC.Z4.I.3.c,v1.0,czesciowe,Udokumentowanie mechanizmów ochrony poza celami.
+UKSC.Z4.I.4,v1.0,pelne,subset_of z A.8.3 i A.5.15.
+UKSC.Z4.I.6.a1,v1.0,czesciowe,Bezzwłoczność cofnięcia poza A.5.18.
+UKSC.Z4.I.6.a2,v1.0,czesciowe,Przesłanka i okres zawieszenia poza A.5.18.
+UKSC.Z4.I.7,v1.0,pelne,subset_of z A.5.18.
+UKSC.Z4.I.8,v1.1,pelne,subset_of z A.6.7.
+UKSC.Z4.I.9,v1.0,czesciowe,Mechanizmy z ustawy o zwalczaniu nadużyć w komunikacji elektronicznej poza normą.
+UKSC.Z4.I.10,v1.0,czesciowe,Odseparowanie logiczne i fizyczne kopii poza A.8.13.
+UKSC.Z4.I.11,v1.0,pelne,subset_of z A.8.13.
+UKSC.Z4.I.12,v1.0,czesciowe,Testowanie procedury na wypadek incydentu poza celami.
+UKSC.Z4.I.13,v1.1,czesciowe,A.8.7 obejmuje ochronę przed złośliwym oprogramowaniem; oprogramowanie antywirusowe dopiero w wytycznych 27002 (R3).
+UKSC.Z4.I.14,v1.0,czesciowe,Tylko intersects; treść cyberhigieny nieokreślona.
+UKSC.Z4.I.15,v1.0,czesciowe,Częstotliwość wydań i cykl życia produktów ICT poza celami.
+UKSC.Z4.I.16,v1.0,czesciowe,Stabilność wersji poza celami.
+UKSC.Z4.I.17,v1.0,czesciowe,Obowiązkowe zagadnienia szkoleń (lit. a-c) poza celami; lit. d - KL.7.3.
+UKSC.Z4.I.18,v1.0,czesciowe,Procedury na wypadek cyberzagrożenia poza celami.
+UKSC.Z4.II.1,v1.0,czesciowe,P6: rodzaje środków ograniczających błędy ludzkie nieustalone - pełność niewykazana.
+UKSC.Z4.II.2,v1.0,brak,Brak celu merytorycznego.
+UKSC.Z4.II.3.a,v1.0,czesciowe,Określenie czasu dostępu poza celami.
+UKSC.Z4.II.3.b,v1.0,pelne,"Suma A.8.14 (nadmiarowość - awarie) i A.5.30 (ciągłość ICT podczas zakłóceń, w tym incydentów) obejmuje oba elementy wymogu (P1)."
+UKSC.Z4.II.4.a,v1.0,pelne,subset_of z A.5.23.
+UKSC.Z4.II.4.b,v1.0,czesciowe,Specyfika usług generatywnej AI poza celami.
+UKSC.Z4.II.5,v1.0,czesciowe,Stan działania systemów i forma monitorowania (oprogramowanie albo MSSP) nie wynikają w całości z celów.
+UKSC.Z4.II.7,v1.0,pelne,subset_of z A.5.20.
+UKSC.Z4.II.8,v1.0,czesciowe,Aktualność produktów jako cel samoistny poza celami.
+UKSC.Z4.II.9,v1.0,czesciowe,Tylko intersects z KL.6.1.3.
+UKSC.Z4.III.2,v1.0,czesciowe,Przegląd bezzwłoczny po rekomendacji poza normą.
+UKSC.Z4.III.3,v1.0,czesciowe,Przegląd bezzwłoczny przy okolicznościach ryzyka poza normą.
+UKSC.Z4.IV,v1.0,czesciowe,Dokumentowanie wszystkich działań poza zakresem „niezbędnym” z klauzul.
+UKSC.10.3.2,v1.0,czesciowe,"P6: lit. a, b i g bez celu w limicie D5; lit. c (KL.6.1.2), d (KL.6.1.3), e (A.7.4), f (A.7.1) - superset_of (dokumentacja ochrony infrastruktury jako element obowiązkowy)."
+UKSC.12.7,v1.0,czesciowe,Uzupełnienie wczesnego ostrzeżenia lub zgłoszenia na żądanie CSIRT poza normą.

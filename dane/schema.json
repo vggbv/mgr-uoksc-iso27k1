@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Model danych mapowania UoKSC - ISO/IEC 27001:2022 (v1.1)",
+  "$defs": {
+    "req_id": {
+      "type": "string",
+      "pattern": "^UKSC\\.(Z4\\.[IVX]+(\\.[0-9a-z]+)*|[0-9]+[a-z]*(\\.[0-9]+[a-z]*)*(\\.[a-z]{1,2})?)(\\.a[0-9]+)?$"
+    },
+    "cel_id": {
+      "type": "string",
+      "pattern": "^(A\\.[5-8]\\.[0-9]{1,2}|KL\\.(4|5|6|7|8|9|10)(\\.[0-9]+)*|BRAK)$"
+    }
+  },
+  "properties": {
+    "wymog": {
+      "type": "object",
+      "required": [
+        "req_id",
+        "jednostka",
+        "tresc",
+        "zrodlo_wymogu",
+        "typ_deontyczny",
+        "adresat",
+        "rezim",
+        "charakter"
+      ],
+      "properties": {
+        "req_id": {
+          "$ref": "#/$defs/req_id"
+        },
+        "zrodlo_wymogu": {
+          "enum": [
+            "NIS2",
+            "2024/2690",
+            "UoKSC",
+            "NIS2+UoKSC"
+          ]
+        },
+        "typ_deontyczny": {
+          "enum": [
+            "obowiazek",
+            "zakaz",
+            "uprawnienie"
+          ]
+        },
+        "adresat": {
+          "enum": [
+            "PK",
+            "PW",
+            "PK+PW",
+            "PW-pub",
+            "8b",
+            "osoba",
+            "kierownik"
+          ]
+        },
+        "charakter": {
+          "enum": [
+            "organizacyjny",
+            "techniczny",
+            "formalno-proceduralny",
+            "sprawozdawczy",
+            "osobowy"
+          ]
+        },
+        "niejednoznacznosc": {
+          "enum": [
+            "",
+            "leksykalna",
+            "skladniowa",
+            "semantyczna",
+            "nieostrosc",
+            "niekompletnosc",
+            "referencyjna",
+            "inna"
+          ]
+        },
+        "nis2_odpowiednik": {
+          "type": "string",
+          "description": "przepis NIS2 będący źródłem wymogu, np. 21.2.d; pusty dla UoKSC"
+        },
+        "sankcja": {
+          "enum": [
+            "podmiot",
+            "kierownik",
+            "oba",
+            "brak"
+          ],
+          "description": "kara pieniężna: podmiot - art. 73, kierownik - art. 73a UoKSC"
+        },
+        "termin_czestotliwosc": {
+          "type": "string"
+        },
+        "uwagi": {
+          "type": "string"
+        },
+        "sankcja_podstawa": {
+          "type": "string",
+          "description": "przepisy karne, np. 73.1.11; 73a.1.14"
+        }
+      }
+    },
+    "mapowanie": {
+      "type": "object",
+      "required": [
+        "map_id",
+        "req_id",
+        "cel_typ",
+        "cel_id",
+        "glowny",
+        "wersja"
+      ],
+      "properties": {
+        "req_id": {
+          "$ref": "#/$defs/req_id"
+        },
+        "cel_typ": {
+          "enum": [
+            "ZA",
+            "KL",
+            "META",
+            "BRAK"
+          ]
+        },
+        "cel_id": {
+          "$ref": "#/$defs/cel_id"
+        },
+        "glowny": {
+          "enum": [
+            "t",
+            "n"
+          ]
+        },
+        "relacja": {
+          "enum": [
+            "equal",
+            "subset_of",
+            "superset_of",
+            "intersects",
+            "no_relation"
+          ],
+          "description": "puste wyłącznie dla cel_typ=META (R5a)"
+        },
+        "sila": {
+          "enum": [
+            "",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "uzasadnienie_typ": {
+          "enum": [
+            "",
+            "syntaktyczne",
+            "semantyczne",
+            "funkcjonalne"
+          ]
+        },
+        "luka_przyczyna": {
+          "enum": [
+            "",
+            "organ",
+            "osobowy",
+            "termin",
+            "dokumentacyjny",
+            "inny"
+          ]
+        },
+        "uzasadnienie": {
+          "type": "string"
+        },
+        "luka_opis": {
+          "type": "string"
+        }
+      }
+    },
+    "dowod": {
+      "type": "object",
+      "required": [
+        "req_id",
+        "typ_dowodu",
+        "metoda_weryfikacji"
+      ],
+      "properties": {
+        "req_id": {
+          "$ref": "#/$defs/req_id"
+        },
+        "typ_dowodu": {
+          "enum": [
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "E6",
+            "E7"
+          ]
+        },
+        "metoda_weryfikacji": {
+          "enum": [
+            "przeglad",
+            "wywiad",
+            "obserwacja",
+            "test"
+          ]
+        },
+        "przyklad": {
+          "type": "string"
+        },
+        "roznica_PK_PW": {
+          "type": "string"
+        }
+      }
+    },
+    "pokrycie": {
+      "type": "object",
+      "description": "pokrycie łączne wymogu",
+      "required": [
+        "req_id",
+        "wersja",
+        "pokrycie"
+      ],
+      "properties": {
+        "req_id": {
+          "$ref": "#/$defs/req_id"
+        },
+        "wersja": {
+          "type": "string"
+        },
+        "pokrycie": {
+          "enum": [
+            "pelne",
+            "czesciowe",
+            "brak"
+          ]
+        },
+        "uzasadnienie_pokrycia": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
